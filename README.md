@@ -221,6 +221,3 @@ Questions? Issues? Suggestions?
 
 If you find this project helpful, please consider giving it a ⭐!
 
----
-
-**Made with ❤️ and AI**
