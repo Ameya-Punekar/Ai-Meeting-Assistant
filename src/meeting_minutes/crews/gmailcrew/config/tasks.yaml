@@ -1,0 +1,6 @@
+compose_and_dispatch_email_task:
+  description: >
+    Compose a professionally formatted HTML email and dispatch it to the designated recipient containing the comprehensive meeting documentation using the provided body content: {body}. Ensure proper HTML formatting, clear structure, and professional presentation of the meeting minutes.
+  expected_output: >
+    A detailed status report indicating whether the email was successfully dispatched to the recipient, including the message ID if successful, or a comprehensive error message if the dispatch failed.
+  agent: automated_email_composition_specialist

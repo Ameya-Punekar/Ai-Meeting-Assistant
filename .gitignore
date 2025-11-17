@@ -1,0 +1,71 @@
+# Environment and Secrets
+.env
+.streamlit/secrets.toml
+
+# Private Documentation (not for GitHub)
+INTERNAL_TECHNICAL_DOCS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Gmail API Credentials (IMPORTANT - DO NOT COMMIT)
+src/meeting_minutes/crews/gmailcrew/tools/credentials.json
+src/meeting_minutes/crews/gmailcrew/tools/token.json
+
+# CrewAI
+.crewai/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.temp
+tmp*/
+
+# Audio files (Optional - uncomment if you don't want to commit audio files)
+# *.wav
+# *.mp3
+# *.m4a
+# *.flac
+
+# Output files
+meeting_minutes/*.txt
+final_report.md
+action_items.txt
+sentiment.txt
+summary.txt
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store

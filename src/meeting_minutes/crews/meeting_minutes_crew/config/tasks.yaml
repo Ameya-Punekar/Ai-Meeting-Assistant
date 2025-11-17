@@ -1,0 +1,43 @@
+extract_and_analyze_meeting_content_task:
+  description: >
+    Perform comprehensive multi-phase analysis on the provided meeting transcript:
+    {transcript}
+
+    PHASE 1 - EXECUTIVE SUMMARY GENERATION:
+    Create a concise yet comprehensive executive summary capturing key discussion points, decisions made, and overall meeting outcomes. Write this summary to "summary.txt" file in the "meeting_minutes" directory using the file writer tool.
+
+    PHASE 2 - ACTION ITEMS EXTRACTION:
+    Meticulously extract all actionable items, tasks, commitments, and follow-up requirements from the transcript. Format each action item with clear ownership and deadlines when mentioned. Write action items to "action_items.txt" file in the "meeting_minutes" directory using the following standardized format:
+    - Action item 1: [Description] (Owner: [Name], Deadline: [Date])
+    - Action item 2: [Description] (Owner: [Name], Deadline: [Date])
+    - ... (continue for all identified action items)
+
+    PHASE 3 - SENTIMENT ANALYSIS:
+    Conduct comprehensive sentiment analysis examining emotional tone, positivity/negativity indicators, engagement levels, conflict points, and consensus areas. Provide detailed analysis with specific examples from the transcript. Write complete sentiment analysis report to "sentiment.txt" file in the "meeting_minutes" directory using the file writer tool.
+
+  expected_output: >
+    Three comprehensive analytical outputs: (1) Executive summary document capturing meeting essence, (2) Complete list of extracted action items with ownership and deadlines, (3) Detailed sentiment analysis report examining emotional and engagement dynamics throughout the meeting.
+  agent: transcript_analysis_and_summarization_specialist
+
+compose_comprehensive_meeting_report_task:
+  description: >
+    Synthesize all analyzed meeting components (executive summary, action items, sentiment analysis) from their respective files and compose a professionally formatted, comprehensive meeting minutes document in markdown format.
+
+    DOCUMENT STRUCTURE REQUIREMENTS:
+    - Meeting Date: Use today's date (November 17, 2025)
+    - Company Name: TylerAI
+    - Meeting Organizer: Tyler
+    - Attendees: Generate realistic list of participants based on transcript content (include roles/titles when possible)
+    - Location: Zoom Virtual Meeting Platform
+    - Include all sections: Executive Summary, Discussion Points, Action Items, Sentiment Analysis, and Next Steps
+
+    FORMATTING REQUIREMENTS:
+    - Use proper markdown headers (##, ###) for section organization
+    - Include bullet points for action items and key points
+    - Use bold formatting for emphasis on critical information
+    - Ensure professional tone and business-appropriate language throughout
+    - Include table formatting for structured data when appropriate
+
+  expected_output: >
+    A comprehensive, professionally formatted meeting minutes document in markdown format that serves as the definitive record of meeting proceedings, including executive summary, detailed discussion points, complete action items list, sentiment analysis insights, and next steps. Document should be ready for distribution to stakeholders.
+  agent: professional_documentation_composer
